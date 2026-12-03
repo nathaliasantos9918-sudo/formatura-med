@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formatura Nathália Gabriele dos Santos · Medicina FACISB</title>
+  <meta name="description" content="Convite digital da formatura em Medicina de Nathália Gabriele dos Santos: programação, hospedagem, mapa, dicas e fotos.">
+  <meta name="theme-color" content="#4b101d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>document.documentElement.className="js"</script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#datas">Ir para o conteúdo</a>
+
+<header class="top" id="topo">
+  <div class="bar">
+    <a class="brand" href="#topo">Formatura <em>Nathália</em></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu"><span class="bars" aria-hidden="true"></span>Menu</button>
+    <nav class="nav" id="menu" aria-label="Seções do site">
+      <a href="#datas">Datas e Locais</a>
+      <a href="#convites">Convites</a>
+      <a href="#hospedagem">Hospedagem</a>
+      <a href="#dicas">Dicas e Recomendações</a>
+      <a href="#fotos">Fotos</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-in">
+      <p class="kicker">Formatura em Medicina</p>
+      <h1>Nathália Gabriele <span>dos Santos</span></h1>
+      <p class="inst">Faculdade de Ciências da Saúde de Barretos Dr. Paulo Prata, FACISB</p>
+      <p class="when"><time datetime="2027-12-15">15 a 18 de dezembro de 2027</time></p>
+      <p class="msg">Uma conquista feita de anos de dedicação, renúncias, desafios, aprendizados e muitos sonhos.</p>
+      <div class="count" id="count" aria-label="Contagem regressiva">
+        <div><b>0</b><span>dias</span></div>
+        <div><b>0</b><span>horas</span></div>
+        <div><b>0</b><span>minutos</span></div>
+        <div><b>0</b><span>segundos</span></div>
+      </div>
+      <a class="btn" href="#datas">Ver programação</a>
+    </div>
+  </section>
+
+  <section class="section" id="datas">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Datas e locais</h2>
+        <p class="lead">Está chegando um dos momentos mais especiais da minha vida, e preparei com carinho a programação dos dias de comemoração. Sei que nem sempre é possível estar em todos os compromissos: o mais importante é celebrar com vocês, seja em um, dois ou em todos os dias.</p>
+      </div>
+
+      <article class="day">
+        <div class="day-date"><b>15</b><span>dezembro</span><small>Quarta-feira</small></div>
+        <div class="day-events">
+          <div class="event">
+            <time>08h00</time>
+            <h3>Colação de grau <em>(oficial)</em></h3>
+            <p class="place">Faculdade de Ciências da Saúde de Barretos Dr. Paulo Prata (FACISB)</p>
+            <p>Avenida Loja Maçônica Renovadora 68, nº 100, Bairro Aeroporto, Barretos/SP</p>
+            <p class="links" data-q="FACISB, Barretos SP"></p>
+          </div>
+        </div>
+      </article>
+
+      <article class="day">
+        <div class="day-date"><b>16</b><span>dezembro</span><small>Quinta-feira</small></div>
+        <div class="day-events">
+          <div class="event">
+            <time>09h00</time>
+            <h3>Missa em Ação de Graças</h3>
+            <p class="place">Catedral Metropolitana de São Sebastião</p>
+            <p>Rua Florêncio de Abreu, s/nº, Centro, Ribeirão Preto/SP</p>
+            <p class="links" data-q="Catedral Metropolitana de São Sebastião, Ribeirão Preto"></p>
+          </div>
+          <div class="event">
+            <time>20h00</time>
+            <h3>Jantar de Gala</h3>
+            <p class="place">Centro de Eventos Taiwan</p>
+            <p>Av. Dr. Francisco Gugliano, 2710, Royal Park, Ribeirão Preto/SP</p>
+            <span class="tag">Traje social</span>
+            <p class="links" data-q="Taiwan Centro de Eventos, Av. Dr. Francisco Gugliano 2710, Ribeirão Preto"></p>
+          </div>
+        </div>
+      </article>
+
+      <article class="day">
+        <div class="day-date"><b>17</b><span>dezembro</span><small>Sexta-feira</small></div>
+        <div class="day-events">
+          <div class="event">
+            <time>19h00</time>
+            <h3>Colação de grau</h3>
+            <p class="place">Centro de Eventos Taiwan</p>
+            <p>Av. Dr. Francisco Gugliano, 2710, Royal Park, Ribeirão Preto/SP</p>
+            <p class="links" data-q="Taiwan Centro de Eventos, Av. Dr. Francisco Gugliano 2710, Ribeirão Preto"></p>
+          </div>
+        </div>
+      </article>
+
+      <article class="day">
+        <div class="day-date"><b>18</b><span>dezembro</span><small>Sábado</small></div>
+        <div class="day-events">
+          <div class="event">
+            <time>22h00</time>
+            <h3>Baile de Gala</h3>
+            <p class="place">Centro de Eventos Taiwan</p>
+            <p>Av. Dr. Francisco Gugliano, 2710, Royal Park, Ribeirão Preto/SP</p>
+            <span class="tag">Traje social</span>
+            <p class="links" data-q="Taiwan Centro de Eventos, Av. Dr. Francisco Gugliano 2710, Ribeirão Preto"></p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section invites" id="convites">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Convites</h2>
+        <p class="lead">Uma ocasião tão especial fica ainda melhor quando é compartilhada com quem faz parte da minha história.</p>
+      </div>
+      <div class="convite">
+        <div class="convite-copy">
+          <p class="invite-eyebrow">Uma celebração para guardar</p>
+          <h3>Quero viver esse momento com você.</h3>
+          <p>Os convites são vendidos diretamente pela empresa responsável pela formatura.</p>
+          <p>Se puder, compre com antecedência: assim você aproveita mais opções de parcelamento.</p>
+          <p class="invite-contact">Ficou com alguma dúvida? Entre em contato comigo.</p>
+        </div>
+        <aside class="convite-ticket" aria-label="Detalhes da formatura">
+          <span class="ticket-overline">Formatura em Medicina</span>
+          <span class="ticket-monogram" aria-hidden="true">N</span>
+          <p class="ticket-name">Nathália</p>
+          <p class="ticket-date">15 — 18 dezembro · 2027</p>
+          <a class="btn" id="convites-link" href="#convites" target="_blank" rel="noopener">Comprar convites</a>
+          <p class="note" id="convites-aviso" hidden>O link será divulgado em breve.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="hospedagem">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Hospedagem</h2>
+        <p class="lead">Hotéis em Ribeirão Preto com condições especiais para a formatura. Veja como conseguir o desconto em cada um.</p>
+      </div>
+      <div class="grid" id="hoteis"></div>
+
+      <h3 class="sub-h">Mapa e distâncias</h3>
+      <div class="mapbox">
+        <div id="mapa" role="region" aria-label="Mapa com o local da formatura, a igreja e os hotéis"></div>
+        <p class="legend"><span><i class="dot wine"></i>Local da formatura</span><span><i class="dot green"></i>Igreja</span><span><i class="dot blue"></i>Hotéis</span></p>
+        <div class="dist">
+          <h4>Taiwan Centro de Eventos</h4>
+          <p>Local do jantar, da colação e do baile.<br>Av. Dr. Francisco Gugliano, 2710, Royal Park</p>
+          <p class="links" data-q="Taiwan Centro de Eventos, Av. Dr. Francisco Gugliano 2710, Ribeirão Preto"></p>
+          <h5>Distâncias aproximadas de carro até o Taiwan</h5>
+          <ul id="dist-lista"></ul>
+        </div>
+      </div>
+      <p class="note">Cupons e condições são oferecidos pelos hotéis à Turma XII de Medicina da FACISB. Reservas, pagamentos e cancelamentos são tratados diretamente com o hotel; confirme valores e disponibilidade para as suas datas antes de reservar.</p>
+    </div>
+  </section>
+
+  <section class="section" id="dicas">
+    <div class="wrap">
+      <div class="sec-head"><h2>Dicas e recomendações</h2></div>
+      <div class="cols">
+        <article class="tip">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8a2.2 2.2 0 1 1 2.2 2.2L12 12v1.5L3 19.5h18L12 13.5"/></svg>
+          <h3>Traje</h3>
+          <p>Para o Jantar de Gala (16/12) e o Baile de Gala (18/12), o traje é <strong>social</strong>.</p>
+          <ul>
+            <li><strong>Mulheres:</strong> vestidos de festa, conjuntos sofisticados ou macacões sociais.</li>
+            <li><strong>Homens:</strong> calça de alfaiataria, camisa social e sapato social. O uso de terno é opcional.</li>
+          </ul>
+          <p>Ribeirão Preto é uma cidade muito quente. Apesar dos locais terem ar-condicionado e serem bem frescos, leve isso em conta na hora de escolher o traje. A proposta é que todos estejam elegantes e, acima de tudo, confortáveis para aproveitar cada momento.</p>
+        </article>
+        <article class="tip">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16v-4l2-5.5h12L20 12v4M3 16h18M7 16v3M17 16v3M7.5 12.5h.01M16.5 12.5h.01"/></svg>
+          <h3>Transporte</h3>
+          <p>O Centro de Eventos Taiwan disponibiliza estacionamento para os convidados.</p>
+          <p>Para quem pretende consumir bebidas alcoólicas, recomendo usar o Uber. O serviço funciona muito bem em Ribeirão Preto e é uma alternativa prática e segura para os deslocamentos.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="fotos">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Fotos</h2>
+        <p class="lead">Tirou fotos nos dias de comemoração? Adicione ao álbum compartilhado e veja também as fotos de todos os convidados.</p>
+      </div>
+      <div class="gallery" id="galeria"></div>
+      <p class="actions"><a class="btn" id="album" href="#fotos" target="_blank" rel="noopener">Abrir álbum compartilhado</a></p>
+      <p class="note" id="album-aviso" hidden>O álbum será aberto em breve.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <h2>Obrigada por fazerem parte da minha história</h2>
+    <p>Mais do que uma conquista profissional, essa formatura representa anos de dedicação, renúncias, desafios, aprendizados e muitos sonhos. Cada pessoa que fez parte dessa caminhada tem um lugar especial nessa história.</p>
+    <p>Espero vocês para comemorarmos juntos!</p>
+    <p class="sign">Com carinho, Nathália</p>
+    <small>Formatura em Medicina · FACISB · 2027</small>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Galeria de fotos" hidden>
+  <button class="lb-x" type="button" aria-label="Fechar">&times;</button>
+  <button class="lb-p" type="button" aria-label="Foto anterior">&lsaquo;</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="lb-n" type="button" aria-label="Próxima foto">&rsaquo;</button>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
