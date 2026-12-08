@@ -1,7 +1,6 @@
 /* ===== CONFIGURAÇÕES (edite aqui) ===== */
 const CONFIG = {
   dataEvento: "2027-12-15T08:00:00-03:00", // início da colação oficial
-  convitesUrl: "",                          // cole aqui o link da compra dos convites
   albumUrl: ""                              // cole o link do álbum compartilhado (Google Fotos ou Drive)
 };
 
@@ -227,6 +226,20 @@ document.querySelectorAll(".sec-head,.convite,.day,.event,.hotel,.tip,.sub-h,.ma
   revelar.observe(el);
 });
 
+/* ===== ABERTURA: a foto se aproxima suavemente ao rolar ===== */
+const heroEl = $(".hero");
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  let esperando = false;
+  addEventListener("scroll", () => {
+    if (esperando) return;
+    esperando = true;
+    requestAnimationFrame(() => {
+      heroEl.style.setProperty("--p", Math.min(scrollY / innerHeight, 1).toFixed(3));
+      esperando = false;
+    });
+  }, { passive: true });
+}
+
 /* ===== MENU MOBILE E CABEÇALHO ===== */
 const topo = $(".top"), burger = $(".burger");
 const menu = abrir => { topo.classList.toggle("open", abrir); burger.setAttribute("aria-expanded", abrir); };
@@ -281,11 +294,3 @@ lb.addEventListener("touchend", e => {
   const dx = e.changedTouches[0].clientX - x0;
   if (Math.abs(dx) > 50 && FOTOS.length > 1) mostrar(atual + (dx < 0 ? 1 : -1));
 });
-
-/* ===== CONVITES ===== */
-if (CONFIG.convitesUrl) {
-  $("#convites-link").href = CONFIG.convitesUrl;
-} else {
-  $("#convites-link").setAttribute("aria-disabled", "true");
-  $("#convites-aviso").hidden = false;
-}

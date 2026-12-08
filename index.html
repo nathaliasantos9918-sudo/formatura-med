@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Formatura Nathália Gabriele dos Santos · Medicina FACISB</title>
   <meta name="description" content="Convite digital da formatura em Medicina de Nathália Gabriele dos Santos: programação, hospedagem, mapa, dicas e fotos.">
-  <meta name="theme-color" content="#4b101d">
+  <meta name="theme-color" content="#5a151e">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -32,12 +32,15 @@
 
 <main>
   <section class="hero">
+    <figure class="hero-photo">
+      <img src="principal.webp" alt="Nathália Gabriele dos Santos, formanda em Medicina pela FACISB, de jaleco, abraçada a si mesma ainda criança, com o rosto pintado." width="1672" height="941" loading="eager" fetchpriority="high" decoding="async">
+    </figure>
+    <div class="hero-overlay" aria-hidden="true"></div>
     <div class="hero-in">
       <p class="kicker">Formatura em Medicina</p>
-      <h1>Nathália Gabriele <span>dos Santos</span></h1>
-      <p class="inst">Faculdade de Ciências da Saúde de Barretos Dr. Paulo Prata, FACISB</p>
-      <p class="when"><time datetime="2027-12-15">15 a 18 de dezembro de 2027</time></p>
+      <h1><span class="n1">Nathália</span><span class="n2">Gabriele dos Santos</span></h1>
       <p class="msg">Uma conquista feita de anos de dedicação, renúncias, desafios, aprendizados e muitos sonhos.</p>
+      <p class="when"><time datetime="2027-12-15">15 a 18 de dezembro de 2027</time></p>
       <div class="count" id="count" aria-label="Contagem regressiva">
         <div><b>0</b><span>dias</span></div>
         <div><b>0</b><span>horas</span></div>
@@ -45,6 +48,7 @@
         <div><b>0</b><span>segundos</span></div>
       </div>
       <a class="btn" href="#datas">Ver programação</a>
+      <p class="inst">Faculdade de Ciências da Saúde de Barretos Dr. Paulo Prata, FACISB</p>
     </div>
   </section>
 
@@ -72,7 +76,7 @@
         <div class="day-date"><b>16</b><span>dezembro</span><small>Quinta-feira</small></div>
         <div class="day-events">
           <div class="event">
-            <time>09h00</time>
+            <time>09h30</time>
             <h3>Missa em Ação de Graças</h3>
             <p class="place">Catedral Metropolitana de São Sebastião</p>
             <p>Rua Florêncio de Abreu, s/nº, Centro, Ribeirão Preto/SP</p>
@@ -81,7 +85,7 @@
           <div class="event">
             <time>20h00</time>
             <h3>Jantar de Gala</h3>
-            <p class="place">Centro de Eventos Taiwan</p>
+            <p class="place">Centro de Eventos Taiwan — Salão Safira</p>
             <p>Av. Dr. Francisco Gugliano, 2710, Royal Park, Ribeirão Preto/SP</p>
             <span class="tag">Traje social</span>
             <p class="links" data-q="Taiwan Centro de Eventos, Av. Dr. Francisco Gugliano 2710, Ribeirão Preto"></p>
@@ -93,9 +97,9 @@
         <div class="day-date"><b>17</b><span>dezembro</span><small>Sexta-feira</small></div>
         <div class="day-events">
           <div class="event">
-            <time>19h00</time>
+            <time>18h00</time>
             <h3>Colação de grau</h3>
-            <p class="place">Centro de Eventos Taiwan</p>
+            <p class="place">Centro de Eventos Taiwan — Salão Esmeralda</p>
             <p>Av. Dr. Francisco Gugliano, 2710, Royal Park, Ribeirão Preto/SP</p>
             <p class="links" data-q="Taiwan Centro de Eventos, Av. Dr. Francisco Gugliano 2710, Ribeirão Preto"></p>
           </div>
@@ -106,7 +110,7 @@
         <div class="day-date"><b>18</b><span>dezembro</span><small>Sábado</small></div>
         <div class="day-events">
           <div class="event">
-            <time>22h00</time>
+            <time>21h00</time>
             <h3>Baile de Gala</h3>
             <p class="place">Centro de Eventos Taiwan</p>
             <p>Av. Dr. Francisco Gugliano, 2710, Royal Park, Ribeirão Preto/SP</p>
@@ -124,22 +128,69 @@
         <h2>Convites</h2>
         <p class="lead">Uma ocasião tão especial fica ainda melhor quando é compartilhada com quem faz parte da minha história.</p>
       </div>
-      <div class="convite">
-        <div class="convite-copy">
-          <p class="invite-eyebrow">Uma celebração para guardar</p>
-          <h3>Quero viver esse momento com você.</h3>
-          <p>Os convites são vendidos diretamente pela empresa responsável pela formatura.</p>
-          <p>Se puder, compre com antecedência: assim você aproveita mais opções de parcelamento.</p>
-          <p class="invite-contact">Ficou com alguma dúvida? Entre em contato comigo.</p>
+      <div class="invite-panel">
+        <div class="invite-panel-copy">
+          <p class="invite-eyebrow">Convites · Formatura 2027</p>
+          <h3>Comemore essa conquista ao meu lado.</h3>
+          <p>Os valores e as condições mudam conforme o lote e a forma de pagamento.</p>
         </div>
-        <aside class="convite-ticket" aria-label="Detalhes da formatura">
-          <span class="ticket-overline">Formatura em Medicina</span>
-          <span class="ticket-monogram" aria-hidden="true">N</span>
-          <p class="ticket-name">Nathália</p>
-          <p class="ticket-date">15 — 18 dezembro · 2027</p>
-          <a class="btn" id="convites-link" href="#convites" target="_blank" rel="noopener">Comprar convites</a>
-          <p class="note" id="convites-aviso" hidden>O link será divulgado em breve.</p>
-        </aside>
+        <div class="invite-contact">
+          <span class="invite-contact-mark" aria-hidden="true">N</span>
+          <p><strong>Para pedir seu convite</strong>Entre em contato diretamente com a formanda Nathália e confirme qual lote está vigente.</p>
+        </div>
+      </div>
+      <div class="lotes">
+        <div class="lotes-heading">
+          <h3>Valores por lote</h3>
+          <p class="lotes-intro">Confira o período antes de fazer seu pedido. Toque em um lote para ver os valores e parcelamentos.</p>
+        </div>
+        <div class="lotes-grid">
+          <details class="lote">
+            <summary><span class="lote-name">1º lote</span><time class="lote-datas" datetime="2026-12-01">01/12/2026</time><span class="lote-ate">até</span><time class="lote-fim" datetime="2027-07-16">16/07/2027</time><span class="lote-toggle" aria-hidden="true"></span></summary>
+            <div class="lote-body">
+              <section class="lote-tipo">
+                <h4>Jantar de Gala</h4>
+                <p class="lote-preco"><span>Boleto ou Pix <small>até 8x</small></span><strong>R$ 830,00</strong></p>
+                <p class="lote-preco"><span>Cartão <small>até 12x</small></span><strong>R$ 930,00</strong></p>
+              </section>
+              <section class="lote-tipo">
+                <h4>Baile de Gala</h4>
+                <p class="lote-preco"><span>Boleto ou Pix <small>até 8x</small></span><strong>R$ 930,00</strong></p>
+                <p class="lote-preco"><span>Cartão <small>até 12x</small></span><strong>R$ 1.030,00</strong></p>
+              </section>
+            </div>
+          </details>
+          <details class="lote">
+            <summary><span class="lote-name">2º lote</span><time class="lote-datas" datetime="2027-07-17">17/07/2027</time><span class="lote-ate">até</span><time class="lote-fim" datetime="2027-09-17">17/09/2027</time><span class="lote-toggle" aria-hidden="true"></span></summary>
+            <div class="lote-body">
+              <section class="lote-tipo">
+                <h4>Jantar de Gala</h4>
+                <p class="lote-preco"><span>Boleto ou Pix <small>até 3x</small></span><strong>R$ 930,00</strong></p>
+                <p class="lote-preco"><span>Cartão <small>até 12x</small></span><strong>R$ 1.030,00</strong></p>
+              </section>
+              <section class="lote-tipo">
+                <h4>Baile de Gala</h4>
+                <p class="lote-preco"><span>Boleto ou Pix <small>até 3x</small></span><strong>R$ 1.030,00</strong></p>
+                <p class="lote-preco"><span>Cartão <small>até 12x</small></span><strong>R$ 1.130,00</strong></p>
+              </section>
+            </div>
+          </details>
+          <details class="lote">
+            <summary><span class="lote-name">3º lote</span><time class="lote-datas" datetime="2027-09-18">18/09/2027</time><span class="lote-ate">até</span><time class="lote-fim" datetime="2027-12-16">16/12/2027</time><span class="lote-toggle" aria-hidden="true"></span></summary>
+            <div class="lote-body">
+              <section class="lote-tipo">
+                <h4>Jantar de Gala</h4>
+                <p class="lote-preco"><span>Boleto ou Pix <small>até 3x</small></span><strong>R$ 1.030,00</strong></p>
+                <p class="lote-preco"><span>Cartão <small>até 6x</small></span><strong>R$ 1.130,00</strong></p>
+              </section>
+              <section class="lote-tipo">
+                <h4>Baile de Gala</h4>
+                <p class="lote-preco"><span>Boleto ou Pix <small>até 3x</small></span><strong>R$ 1.130,00</strong></p>
+                <p class="lote-preco"><span>Cartão <small>até 6x</small></span><strong>R$ 1.230,00</strong></p>
+              </section>
+            </div>
+          </details>
+        </div>
       </div>
     </div>
   </section>
