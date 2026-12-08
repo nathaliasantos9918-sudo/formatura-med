@@ -37,9 +37,10 @@ const HOTEIS = [
     endereco: "Av. Dr. José Cesário Monteiro da Silva Filho, 150, Jardim Nova Aliança, Ribeirão Preto/SP",
     foto: FOTO + "tryp-fachada.webp",
     selo: "30% de desconto",
-    como: "A reserva é feita por um link individual da formanda. Peça o link para a Nathália e reserve com o desconto.",
-    link: "", // cole aqui o link individual da Nathália quando ela receber do hotel
-    botao: "Reservar com o link"
+    como: "Use o link abaixo para fazer a reserva com o desconto; o cupom já está identificado no link.",
+    cupom: "FORMATURANATHALIAGABRIELE",
+    link: "https://nacionalinn.letsbook.com.br/reserva/link-publico?r=a4b526d581e146cd9dcf014fae694a97&p=FORMATURANATHALIAGABRIELE",
+    botao: "Reservar com o desconto"
   },
   {
     nome: "Hotel JP Ribeirão Preto Resort & Convenções",
@@ -90,7 +91,7 @@ $("#hoteis").innerHTML = HOTEIS.map(h => `
       <p class="addr">${esc(h.endereco)}</p>
       <div class="how">
         <b>Como conseguir o desconto</b>${esc(h.como)}
-        ${h.cupom ? `<div class="code">Cupom <code>${esc(h.cupom)}</code><button type="button" class="btn ghost" data-copy="${esc(h.cupom)}">Copiar</button></div>` : ""}
+        ${h.cupom ? `<div class="code"><span class="code-label">Cupom</span><code title="${esc(h.cupom)}">${esc(h.cupom)}</code><button type="button" class="btn ghost" data-copy="${esc(h.cupom)}">Copiar</button></div>` : ""}
       </div>
       ${h.link ? `<a class="btn" href="${esc(h.link)}" target="_blank" rel="noopener">${esc(h.botao)}</a>` : ""}
     </div>
@@ -102,12 +103,41 @@ document.querySelectorAll(".ph img").forEach(i => i.addEventListener("error", ()
 // Copiar cupom
 document.addEventListener("click", e => {
   const b = e.target.closest("[data-copy]");
-  if (!b || !navigator.clipboard) return;
-  navigator.clipboard.writeText(b.dataset.copy).then(() => {
-    const t = b.textContent;
-    b.textContent = "Copiado";
-    setTimeout(() => (b.textContent = t), 1500);
-  });
+  if (!b) return;
+
+  const copiar = async () => {
+    const texto = b.dataset.copy;
+
+    if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(texto);
+      return;
+    }
+
+    const campo = document.createElement("textarea");
+    campo.value = texto;
+    campo.setAttribute("readonly", "");
+    campo.style.position = "fixed";
+    campo.style.opacity = "0";
+    document.body.appendChild(campo);
+    campo.select();
+    campo.setSelectionRange(0, campo.value.length);
+
+    if (!document.execCommand("copy")) {
+      throw new Error("Não foi possível copiar");
+    }
+    campo.remove();
+  };
+
+  copiar()
+    .then(() => {
+      const textoOriginal = b.textContent;
+      b.textContent = "Copiado";
+      setTimeout(() => (b.textContent = textoOriginal), 1500);
+    })
+    .catch(() => {
+      b.textContent = "Erro ao copiar";
+      setTimeout(() => (b.textContent = "Copiar"), 1500);
+    });
 });
 
 // Links de Waze e Google Maps
